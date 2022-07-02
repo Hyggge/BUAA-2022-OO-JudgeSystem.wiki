@@ -1,6 +1,6 @@
 # How to Contribute
 
-* 进行修改时，先在 main 分支上基础新建工作分支，在工作分支上进行修改，修改完成后发送 Pull Request 与主分支合并
+* 进行修改时，先在 main 分支基础上新建工作分支，在工作分支上进行修改，修改完成后发送 Pull Request 与主分支合并
 * 工作分支名：[feature]-[year]（例：coding-standard-2022）
 * 可随时将本地分支 push 至本仓库
 * 可随时开启 Pull Request，但在内容就绪前应标注 Draft
